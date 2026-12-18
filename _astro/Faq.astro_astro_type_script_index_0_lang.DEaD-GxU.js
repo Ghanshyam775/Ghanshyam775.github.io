@@ -1,0 +1,1 @@
+var e=[];addEventListener(`beforeprint`,()=>{for(let t of document.querySelectorAll(`.faq__item:not([open])`))t.open=!0,e.push(t)}),addEventListener(`afterprint`,()=>{for(let t of e.splice(0))t.open=!1});

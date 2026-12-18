@@ -1,0 +1,84 @@
+# Axoriva Physio
+
+> A team of HCPC-registered, Chartered (CSP) physiotherapists offering in-clinic appointments in Stanmore, London and home-visit physiotherapy across Greater London. Booking online sends an appointment request; we reply to confirm a convenient time. In an emergency call 999, or NHS 111 for urgent advice.
+
+## Facts
+
+- Website: https://axorivaphysio.co.uk
+- Registration and membership: HCPC Registered Physiotherapist; Chartered Society of Physiotherapy (CSP) member
+- Service model: In-clinic physiotherapy in Stanmore, London and home visits across Greater London
+- Address: 102, Phase 2, Stanmore Business and Innovation Centre, Howard Rd, Stanmore, Greater London, HA7 1BT
+- Email: contact@axorivaphysio.co.uk
+- Opening hours: Monday to Friday: 8am to 7.30pm; Saturday: 9am to 4pm
+- Where patients are seen: At the clinic in Stanmore, or at your home across Greater London
+- GP referral needed: No. You can book directly. Some insurers ask for a GP referral before they pay.
+- First appointment at the clinic: 60 minutes, £75
+- Follow-up at the clinic: 45 minutes, £60
+- First home visit: 60 minutes, £110
+- Home visit area: across Greater London
+- Reply to booking requests: one working day
+- Book a clinic or home appointment: https://axorivaphysio.co.uk/book/
+
+## Services
+
+- [Physiotherapy services](https://axorivaphysio.co.uk/physiotherapy/)
+- [Back, neck and joint pain](https://axorivaphysio.co.uk/physiotherapy/musculoskeletal/): Back, neck, shoulder, hip, knee and other joint and muscle pain. Assessment, exercise and hands-on treatment.
+- [Sports injuries](https://axorivaphysio.co.uk/physiotherapy/sports-injuries/): Sprains, strains, tendon pain and overuse injuries from sport, with a graded plan back to training.
+- [Rehabilitation after surgery](https://axorivaphysio.co.uk/physiotherapy/post-operative-rehabilitation/): After a hip or knee replacement, ligament repair, shoulder surgery or other operation. At the clinic or at home.
+- [Neurological physiotherapy](https://axorivaphysio.co.uk/physiotherapy/neurological/): Rehabilitation after a stroke, and for Parkinson's, multiple sclerosis and other neurological conditions.
+- [Older adults, balance and falls](https://axorivaphysio.co.uk/physiotherapy/older-adults/): Unsteadiness, falls, stiffness and confidence on your feet. Strength and balance work, often at home.
+- [Persistent pain](https://axorivaphysio.co.uk/physiotherapy/persistent-pain/): Pain that has lasted three months or more. Gradual exercise, pacing and a plan to do more of what matters.
+- [Sports and soft tissue massage](https://axorivaphysio.co.uk/physiotherapy/sports-massage/): Firm hands-on work on the muscles from a physiotherapist, for relaxation, tension and everyday aches.
+- [Home visit physiotherapy](https://axorivaphysio.co.uk/home-visit-physiotherapy/): A physiotherapist comes to you, for people who find it hard to get out or would rather be seen at home.
+
+## Conditions
+
+- [Conditions body map and index](https://axorivaphysio.co.uk/conditions/)
+- [Lower back pain](https://axorivaphysio.co.uk/conditions/lower-back-pain/): Pain and stiffness in the lower back, from a pulled muscle to pain that keeps coming back.
+- [Sciatica](https://axorivaphysio.co.uk/conditions/sciatica/): Pain, tingling or numbness running from the lower back down the back of one leg.
+- [Neck pain and related headaches](https://axorivaphysio.co.uk/conditions/neck-pain/): Neck pain and stiffness, including headaches that come with neck tension.
+- [Shoulder pain](https://axorivaphysio.co.uk/conditions/shoulder-pain/): Shoulder pain and stiffness, including frozen shoulder and rotator cuff problems.
+- [Tennis elbow and golfer's elbow](https://axorivaphysio.co.uk/conditions/tennis-elbow/): Pain on the outside or inside of the elbow from gripping and repeated arm movements.
+- [Hip pain and osteoarthritis](https://axorivaphysio.co.uk/conditions/hip-pain/): Hip pain and stiffness, including osteoarthritis, bursitis and strains around the hip.
+- [Knee pain and osteoarthritis](https://axorivaphysio.co.uk/conditions/knee-pain/): Knee pain from sprains, overuse, cartilage and ligament injuries, and osteoarthritis.
+- [Ankle sprains and Achilles pain](https://axorivaphysio.co.uk/conditions/ankle-sprain/): Sprained ankles, ankles that keep going over, and Achilles tendon pain.
+- [After a hip or knee replacement](https://axorivaphysio.co.uk/conditions/joint-replacement-rehabilitation/): Rehabilitation after a hip or knee replacement, at home in the early weeks and later at the clinic.
+- [Rehabilitation after a stroke, at home](https://axorivaphysio.co.uk/conditions/stroke-rehabilitation/): Physiotherapy at home after a stroke, for walking, balance, strength and everyday tasks.
+
+## Exercise videos and guided home routines
+
+- [Exercise videos](https://axorivaphysio.co.uk/exercises/): Guided physiotherapy exercises by body area with step-by-step instructions and safety tips.
+
+## Physiotherapy advice and recovery guides
+
+- [Blog](https://axorivaphysio.co.uk/blog/)
+- [Clinic or home-visit physiotherapy in London: how to choose](https://axorivaphysio.co.uk/blog/clinic-vs-home-visit-physiotherapy-london/): How to decide between our London clinic room and a Greater London home visit, what equipment is available in each setting, and when switching makes sense.
+- [Knee pain on stairs and squats: how physiotherapy rebuilds strength](https://axorivaphysio.co.uk/blog/knee-pain-stairs-and-squats-strength-guide/): Why stairs and bending load the front of the knee, how hip and thigh strength share the work, and three graded physiotherapy exercises.
+- [Returning to running after a sprain or tendon injury: a staged plan](https://axorivaphysio.co.uk/blog/returning-to-running-after-sprain-or-tendon-injury/): Why complete rest rarely prepares tendons for pavement impact, practical strength readiness checks, and a steady walk-jog return plan.
+- [Home physiotherapy across London: what happens at your first visit?](https://axorivaphysio.co.uk/blog/home-physiotherapy-london-what-to-expect/): What a home-visit physiotherapist brings to your London home, how much room you need, and how the first session works.
+- [How to tell if your walking stick is the right height](https://axorivaphysio.co.uk/blog/walking-stick-height-guide/): Step-by-step measurement check, which hand to hold your stick in, and common setup mistakes that cause shoulder or back ache.
+- [Difficulty standing up from a chair: causes and physiotherapy exercises](https://axorivaphysio.co.uk/blog/standing-up-from-chair-difficulty/): Common reasons standing from a sofa feels hard, the nose-over-toes technique, and progressive home strength exercises.
+- [Preventing falls at home: strength and balance advice for older adults](https://axorivaphysio.co.uk/blog/preventing-falls-older-adults-home/): Practical strength, balance and home-environment steps backed by NICE guidance to keep older adults steady at home.
+- [Recovering mobility after a stroke with home physiotherapy](https://axorivaphysio.co.uk/blog/recovering-mobility-after-stroke-at-home/): How home rehabilitation bridges hospital discharge, what task-specific stroke physio involves, and how carers can help.
+- [Desk posture and lower back stiffness: practical daily habits](https://axorivaphysio.co.uk/blog/lower-back-pain-desk-posture-exercises/): Why stillness—not slouching—drives desk stiffness, ergonomic basics that matter, and two-minute movement resets.
+
+## Treatments
+
+- [Manual therapy](https://axorivaphysio.co.uk/treatments/#manual-therapy): Hands-on treatment to joints, muscles and soft tissue, used alongside exercise rather than on its own.
+- [Exercise rehabilitation](https://axorivaphysio.co.uk/treatments/#exercise-rehabilitation): Exercises chosen for your problem and your goals, built up over time. The core of most physiotherapy.
+- [Acupuncture and dry needling](https://axorivaphysio.co.uk/treatments/#acupuncture-and-dry-needling): Fine needles placed in the skin and muscle. Sometimes used for short-term relief of some types of pain, alongside exercise.
+- [Shockwave therapy](https://axorivaphysio.co.uk/treatments/#shockwave-therapy): Sound-wave pulses delivered through the skin to a painful tendon. NICE says the evidence on how well it works is inconsistent.
+- [Electrotherapy](https://axorivaphysio.co.uk/treatments/#electrotherapy): Treatments that use a small electrical current, such as TENS. Not a main treatment here, and never used on its own.
+- [Taping](https://axorivaphysio.co.uk/treatments/#taping): Rigid or stretchy tape applied to the skin to support a joint or remind you how to move. One part of a plan, not a treatment alone.
+- [Workstation advice](https://axorivaphysio.co.uk/treatments/#workstation-advice): Practical advice on how your desk, chair and screen are set up, and on breaks and movement during the working day.
+- [Prehabilitation](https://axorivaphysio.co.uk/treatments/#prehabilitation): Exercise and advice before an operation such as a hip or knee replacement, so you know what to expect and what to do afterwards.
+
+## Practical
+
+- [London areas covered](https://axorivaphysio.co.uk/areas/)
+- [Fees and insurance](https://axorivaphysio.co.uk/fees/)
+- [Questions](https://axorivaphysio.co.uk/faq/)
+- [About the physiotherapist](https://axorivaphysio.co.uk/about/)
+- [Contact](https://axorivaphysio.co.uk/contact/)
+- [Privacy notice](https://axorivaphysio.co.uk/privacy/)
+- [Accessibility statement](https://axorivaphysio.co.uk/accessibility/)

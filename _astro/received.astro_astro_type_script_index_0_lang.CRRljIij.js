@@ -1,0 +1,1 @@
+document.addEventListener(`astro:page-load`,()=>{let e=document.querySelector(`[data-copy-ref]`);e&&e.addEventListener(`click`,async()=>{let t=e.dataset.copyRef;if(t&&navigator.clipboard)try{await navigator.clipboard.writeText(t),e.textContent=`Copied`,setTimeout(()=>{e.textContent=`Copy reference`},2e3)}catch{}})});
